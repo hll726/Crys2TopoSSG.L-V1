@@ -1,6 +1,6 @@
 # Crys2TopoSSG.L
 
-Crys2TopoSSG.L is a Mathematica package for generating collinear magnetic structures and analyzing electronic band topology based on spin space groups (SSGs) and magnetic space groups (MSGs).
+Crys2TopoSSG.L is a Mathematica package for generating collinear magnetic structures and analyzing electronic band topology based on spin space groups (SSGs) and magnetic space groups (MSGs). Starting from an arbitrary nonmagnetic inorganic crystal structure, it generates candidate collinear magnetic structures.
 
 ## Main Features
 
